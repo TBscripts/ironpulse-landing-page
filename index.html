@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>IronPulse Gym</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="logo.png" />
+</head>
+
+<body>
+
+  <header class="header">
+   <nav class="navbar">
+
+  <a href="#" class="logo">
+    <span>IronPulse</span>
+  </a>
+
+  <ul class="nav-links" id="navLinks">
+    <li>
+      <a href="#inicio"
+         data-pt="Início"
+         data-en="Home"
+         data-es="Inicio">Início</a>
+    </li>
+
+    <li>
+      <a href="#beneficios"
+         data-pt="Benefícios"
+         data-en="Benefits"
+         data-es="Beneficios">Benefícios</a>
+    </li>
+
+    <li>
+      <a href="#planos"
+         data-pt="Planos"
+         data-en="Plans"
+         data-es="Planes">Planos</a>
+    </li>
+
+    <li>
+      <a href="#faq"
+         data-pt="Dúvidas"
+         data-en="FAQ"
+         data-es="Dudas">Dúvidas</a>
+    </li>
+
+    <li>
+      <a href="#contato"
+         data-pt="Contato"
+         data-en="Contact"
+         data-es="Contacto">Contato</a>
+    </li>
+  </ul>
+
+  <!-- 🔥 AGRUPA TUDO AQUI -->
+  <div class="nav-actions">
+
+    <button class="menu-btn" id="menuBtn">☰</button>
+
+    <div class="language-selector">
+      <button id="langBtn">🇧🇷 PT</button>
+
+      <div class="language-menu" id="languageMenu">
+        <button data-lang="pt">🇧🇷 Português</button>
+        <button data-lang="en">🇺🇸 English</button>
+        <button data-lang="es">🇪🇸 Español</button>
+      </div>
+    </div>
+
+  </div>
+
+</nav>
+  </header>
+
+  <main>
+
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <span class="hero-tag"
+              data-pt="Academia de alta performance"
+              data-en="High performance gym"
+              data-es="Gimnasio de alto rendimiento">
+          Academia de alta performance
+        </span>
+
+        <h1 data-pt="Transforme seu corpo. Construa sua disciplina."
+            data-en="Transform your body. Build your discipline."
+            data-es="Transforma tu cuerpo. Construye tu disciplina.">
+          Transforme seu corpo. Construa sua disciplina.
+        </h1>
+
+        <p data-pt="Treinos inteligentes, estrutura moderna e acompanhamento para quem quer sair do comum."
+           data-en="Smart workouts, modern structure and support for those who want real results."
+           data-es="Entrenamientos inteligentes, estructura moderna y acompañamiento para quienes quieren resultados reales.">
+          Treinos inteligentes, estrutura moderna e acompanhamento para quem quer sair do comum.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#planos" class="btn-primary"
+             data-pt="Ver planos"
+             data-en="View plans"
+             data-es="Ver planes">Ver planos</a>
+
+          <a href="#contato" class="btn-secondary"
+             data-pt="Fale conosco"
+             data-en="Contact us"
+             data-es="Contáctanos">Fale conosco</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h3 data-pt="Programa 12 semanas"
+            data-en="12-week program"
+            data-es="Programa de 12 semanas">
+          Programa 12 semanas
+        </h3>
+
+        <p data-pt="Foco em força, estética e evolução constante."
+           data-en="Focus on strength, aesthetics and constant progress."
+           data-es="Enfoque en fuerza, estética y evolución constante.">
+          Foco em força, estética e evolução constante.
+        </p>
+      </div>
+    </section>
+
+    <section class="benefits" id="beneficios">
+      <h2 class="section-title"
+          data-pt="Por que treinar na IronPulse?"
+          data-en="Why train at IronPulse?"
+          data-es="¿Por qué entrenar en IronPulse?">
+        Por que treinar na IronPulse?
+      </h2>
+
+      <div class="cards">
+        <div class="card">
+          <h3 data-pt="Treinos eficientes"
+              data-en="Efficient workouts"
+              data-es="Entrenamientos eficientes">
+            Treinos eficientes
+          </h3>
+
+          <p data-pt="Métodos pensados para acelerar sua evolução com segurança."
+             data-en="Methods designed to speed up your progress safely."
+             data-es="Métodos pensados para acelerar tu evolución con seguridad.">
+            Métodos pensados para acelerar sua evolução com segurança.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3 data-pt="Ambiente motivador"
+              data-en="Motivating environment"
+              data-es="Ambiente motivador">
+            Ambiente motivador
+          </h3>
+
+          <p data-pt="Uma academia feita para quem quer foco, energia e resultado."
+             data-en="A gym made for those who want focus, energy and results."
+             data-es="Un gimnasio hecho para quienes quieren enfoque, energía y resultados.">
+            Uma academia feita para quem quer foco, energia e resultado.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3 data-pt="Acompanhamento"
+              data-en="Professional support"
+              data-es="Acompañamiento profesional">
+            Acompanhamento
+          </h3>
+
+          <p data-pt="Suporte para você treinar melhor e manter consistência."
+             data-en="Support to help you train better and stay consistent."
+             data-es="Apoyo para entrenar mejor y mantener la constancia.">
+            Suporte para você treinar melhor e manter consistência.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="plans" id="planos">
+      <div class="section-header">
+        <span data-pt="Escolha seu plano"
+              data-en="Choose your plan"
+              data-es="Elige tu plan">
+          Escolha seu plano
+        </span>
+
+        <h2 data-pt="Comece hoje sua transformação"
+            data-en="Start your transformation today"
+            data-es="Comienza tu transformación hoy">
+          Comece hoje sua transformação
+        </h2>
+
+        <p data-pt="Planos simples, diretos e feitos para quem quer resultado de verdade."
+           data-en="Simple and direct plans made for those who want real results."
+           data-es="Planes simples y directos para quienes quieren resultados reales.">
+          Planos simples, diretos e feitos para quem quer resultado de verdade.
+        </p>
+      </div>
+
+      <div class="plans-grid">
+
+        <div class="plan-card">
+          <h3 data-pt="Mensal"
+              data-en="Monthly"
+              data-es="Mensual">Mensal</h3>
+
+          <p class="plan-desc"
+             data-pt="Para quem quer começar sem compromisso."
+             data-en="For those who want to start without commitment."
+             data-es="Para quienes quieren empezar sin compromiso.">
+            Para quem quer começar sem compromisso.
+          </p>
+
+          <div class="price">
+            <span>R$</span>99
+            <small data-pt="/mês" data-en="/month" data-es="/mes">/mês</small>
+          </div>
+
+          <ul>
+            <li data-pt="Acesso à musculação"
+                data-en="Gym access"
+                data-es="Acceso a musculación">Acesso à musculação</li>
+
+            <li data-pt="Equipamentos modernos"
+                data-en="Modern equipment"
+                data-es="Equipos modernos">Equipamentos modernos</li>
+
+            <li data-pt="Ambiente climatizado"
+                data-en="Air-conditioned space"
+                data-es="Ambiente climatizado">Ambiente climatizado</li>
+          </ul>
+
+          <a href="#" class="plan-btn" onclick="openWhatsApp('mensal')"
+             data-pt="Escolher plano"
+             data-en="Choose plan"
+             data-es="Elegir plan">Escolher plano</a>
+        </div>
+
+        <div class="plan-card featured">
+          <div class="badge"
+               data-pt="Mais escolhido"
+               data-en="Most chosen"
+               data-es="Más elegido">
+            Mais escolhido
+          </div>
+
+          <h3 data-pt="12 Semanas"
+              data-en="12 Weeks"
+              data-es="12 Semanas">12 Semanas</h3>
+
+          <p class="plan-desc"
+             data-pt="Para quem quer foco, disciplina e resultado."
+             data-en="For those who want focus, discipline and results."
+             data-es="Para quienes quieren enfoque, disciplina y resultados.">
+            Para quem quer foco, disciplina e resultado.
+          </p>
+
+          <div class="price">
+            <span>R$</span>199
+            <small data-pt="/mês" data-en="/month" data-es="/mes">/mês</small>
+          </div>
+
+          <ul>
+            <li data-pt="Acesso completo à academia"
+                data-en="Full gym access"
+                data-es="Acceso completo al gimnasio">Acesso completo à academia</li>
+
+            <li data-pt="Acompanhamento profissional"
+                data-en="Professional support"
+                data-es="Acompañamiento profesional">Acompanhamento profissional</li>
+
+            <li data-pt="Plano focado em evolução"
+                data-en="Progress-focused plan"
+                data-es="Plan enfocado en evolución">Plano focado em evolução</li>
+
+            <li data-pt="Suporte para consistência"
+                data-en="Support for consistency"
+                data-es="Apoyo para constancia">Suporte para consistência</li>
+          </ul>
+
+          <a href="#" class="plan-btn" onclick="openWhatsApp('12semanas')"
+             data-pt="Começar agora"
+             data-en="Start now"
+             data-es="Empezar ahora">Começar agora</a>
+        </div>
+
+        <div class="plan-card">
+          <h3 data-pt="Premium"
+              data-en="Premium"
+              data-es="Premium">Premium</h3>
+
+          <p class="plan-desc"
+             data-pt="Para quem quer acompanhamento mais completo."
+             data-en="For those who want more complete support."
+             data-es="Para quienes quieren un acompañamiento más completo.">
+            Para quem quer acompanhamento mais completo.
+          </p>
+
+          <div class="price">
+            <span>R$</span>299
+            <small data-pt="/mês" data-en="/month" data-es="/mes">/mês</small>
+          </div>
+
+          <ul>
+            <li data-pt="Todos os benefícios do 12 Semanas"
+                data-en="All 12-week plan benefits"
+                data-es="Todos los beneficios del plan de 12 semanas">Todos os benefícios do 12 Semanas</li>
+
+            <li data-pt="Avaliação física inicial"
+                data-en="Initial physical assessment"
+                data-es="Evaluación física inicial">Avaliação física inicial</li>
+
+            <li data-pt="Treino personalizado"
+                data-en="Personalized workout"
+                data-es="Entrenamiento personalizado">Treino personalizado</li>
+
+            <li data-pt="Check-in de evolução"
+                data-en="Progress check-in"
+                data-es="Seguimiento de evolución">Check-in de evolução</li>
+          </ul>
+
+          <a href="#" class="plan-btn" onclick="openWhatsApp('premium')"
+             data-pt="Quero Premium"
+             data-en="I want Premium"
+             data-es="Quiero Premium">Quero Premium</a>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <h2 class="section-title"
+          data-pt="Dúvidas frequentes"
+          data-en="Frequently asked questions"
+          data-es="Preguntas frecuentes">
+        Dúvidas frequentes
+      </h2>
+
+      <div class="faq-item">
+        <button class="faq-question"
+                data-pt="Preciso ter experiência para começar?"
+                data-en="Do I need experience to start?"
+                data-es="¿Necesito experiencia para empezar?">
+          Preciso ter experiência para começar?
+        </button>
+
+        <p class="faq-answer"
+           data-pt="Não. Temos opções para iniciantes e para alunos avançados."
+           data-en="No. We have options for beginners and advanced students."
+           data-es="No. Tenemos opciones para principiantes y alumnos avanzados.">
+          Não. Temos opções para iniciantes e para alunos avançados.
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question"
+                data-pt="Posso testar antes de fechar um plano?"
+                data-en="Can I try it before choosing a plan?"
+                data-es="¿Puedo probar antes de elegir un plan?">
+          Posso testar antes de fechar um plano?
+        </button>
+
+        <p class="faq-answer"
+           data-pt="Sim. Entre em contato para saber sobre aula experimental."
+           data-en="Yes. Contact us to learn about a trial class."
+           data-es="Sí. Contáctanos para saber sobre una clase de prueba.">
+          Sim. Entre em contato para saber sobre aula experimental.
+        </p>
+      </div>
+    </section>
+
+    <section class="contact" id="contato">
+      <div class="contact-box">
+        <h2 data-pt="Pronto para começar?"
+            data-en="Ready to start?"
+            data-es="¿Listo para empezar?">
+          Pronto para começar?
+        </h2>
+
+        <p data-pt="Clique no botão abaixo e fale com nossa equipe."
+           data-en="Click the button below and talk to our team."
+           data-es="Haz clic en el botón de abajo y habla con nuestro equipo.">
+          Clique no botão abaixo e fale com nossa equipe.
+        </p>
+
+        <a href="#" class="btn-primary" onclick="openWhatsApp('geral')"
+           data-pt="Falar no WhatsApp"
+           data-en="Chat on WhatsApp"
+           data-es="Hablar por WhatsApp">
+          Falar no WhatsApp
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <a href="#" class="whatsapp-btn" onclick="openWhatsApp('geral')">
+    <img src="whatsapp.png" alt="WhatsApp">
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
